@@ -1,33 +1,57 @@
-Calculator
-Overview
-This project is a simple calculator application built using Python's Tkinter library. The calculator supports basic arithmetic operations including addition, subtraction, multiplication, division, and percentage calculations. It features a graphical user interface (GUI) that mimics the appearance and functionality of a physical calculator.
+# Calculator using Tkinter
 
-Features
-Basic Arithmetic Operations: Perform addition, subtraction, multiplication, division, and percentage calculations.
-Clear Entry: Clear the current input with the 'C' button.
-Parentheses: Supports operations within parentheses.
-Responsive GUI: The application has a responsive and user-friendly graphical interface.
-Requirements
-Python 3.x
-How to Run
-Clone the repository:
-bash
-Copy code
-git clone https://github.com/JILLELLARAGHUNATH/Calculator-using-Tkinter.git
-Navigate to the project directory:
-bash
-Copy code
-cd calculator
-Run the application:
-bash
-Copy code
-python Calculator.py
-Code Description
-Calculator.py: This is the main script that contains the implementation of the calculator. It sets up the GUI using Tkinter and defines the functionality for the calculator buttons.
-Code Structure
-plaintext
-Copy code
-Calculator/
-│
-├── Calculator.py   # Main Python script for the calculator
-└── README.md       # Project description and setup instructions
+A simple desktop calculator built with Python's built-in Tkinter GUI toolkit. It provides a button-based interface for entering arithmetic expressions.
+
+## Features
+
+- Graphical calculator window.
+- Addition, subtraction, multiplication, and division.
+- Parentheses and decimal input.
+- Percentage symbol input.
+- Clear button and result display.
+- Fixed-size desktop window.
+
+## Requirements
+
+- Python 3
+- Tkinter (included with many standard Python installations; on some Linux distributions it must be installed separately)
+
+No third-party Python packages are required.
+
+## Run locally
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/JILLELLARAGHUNATH/Calculator-using-Tkinter.git
+   ```
+
+2. Open the project directory:
+
+   ```bash
+   cd Calculator-using-Tkinter
+   ```
+
+3. Run the application:
+
+   ```bash
+   python Calculator.py
+   ```
+
+A desktop window should open. On Linux, if Tkinter is missing, install the Python Tk package provided by your distribution.
+
+## Project structure
+
+```text
+Calculator-using-Tkinter/
+├── Calculator.py
+└── README.md
+```
+
+## Security note
+
+This project is a learning example. The current implementation evaluates the entered expression using Python's `eval()`. Do not use it with untrusted or externally supplied input. A safer next step is to replace `eval()` with a restricted expression parser (for example, one based on Python's `ast` module) that explicitly permits only numeric constants and approved arithmetic operators.
+
+## License
+
+No license file is currently included. Add a license before allowing others to reuse or redistribute the code.
